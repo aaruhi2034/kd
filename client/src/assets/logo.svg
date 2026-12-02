@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="t">
+  <title id="t">K.D. Computer Institute Mariahu - Institute of Computer Education logo</title>
+  <!-- Sunburst badge -->
+  <polygon points="500.0,45.0 530.9,96.4 570.3,51.2 591.9,107.1 638.5,69.4 650.0,128.3 702.5,99.3 703.6,159.2 760.3,139.8 751.0,199.0 810.2,189.7 790.8,246.4 850.7,247.5 821.7,300.0 880.6,311.5 842.9,358.1 898.8,379.7 853.6,419.1 905.0,450.0 853.6,480.9 898.8,520.3 842.9,541.9 880.6,588.5 821.7,600.0 850.7,652.5 790.8,653.6 810.2,710.3 751.0,701.0 760.3,760.2 703.6,740.8 702.5,800.7 650.0,771.7 638.5,830.6 591.9,792.9 570.3,848.8 530.9,803.6 500.0,855.0 469.1,803.6 429.7,848.8 408.1,792.9 361.5,830.6 350.0,771.7 297.5,800.7 296.4,740.8 239.7,760.2 249.0,701.0 189.8,710.3 209.2,653.6 149.3,652.5 178.3,600.0 119.4,588.5 157.1,541.9 101.2,520.3 146.4,480.9 95.0,450.0 146.4,419.1 101.2,379.7 157.1,358.1 119.4,311.5 178.3,300.0 149.3,247.5 209.2,246.4 189.8,189.7 249.0,199.0 239.7,139.8 296.4,159.2 297.5,99.3 350.0,128.3 361.5,69.4 408.1,107.1 429.7,51.2 469.1,96.4" fill="#f3df4a"/>
+  <circle cx="500" cy="450" r="335" fill="#222222"/>
+  <circle cx="500" cy="450" r="232" fill="none" stroke="#f3df4a" stroke-width="3"/>
+  <!-- Curved heading text -->
+  <defs>
+    <path id="arcTop" d="M 285.4 600.3 A 262 262 0 1 1 714.6 600.3"/>
+    <path id="arcRibbon" d="M 190 838 Q 500 912 810 838"/>
+  </defs>
+  <text font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="46" fill="#f3df4a" letter-spacing="3">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">K.D. COMPUTER INSTITUTE MARIAHU</textPath>
+  </text>
+  <polygon points="288.2,623.7 291.7,634.6 302.9,632.2 295.2,640.7 302.9,649.2 291.7,646.8 288.2,657.7 284.7,646.8 273.5,649.2 281.2,640.7 273.5,632.2 284.7,634.6" fill="#f3df4a"/>
+  <polygon points="711.8,623.7 715.3,634.6 726.5,632.2 718.8,640.7 726.5,649.2 715.3,646.8 711.8,657.7 708.3,646.8 697.1,649.2 704.8,640.7 697.1,632.2 708.3,634.6" fill="#f3df4a"/>
+  <!-- Letter D with K inside -->
+  <path fill="#f3df4a" fill-rule="evenodd" d="M 318 318 H 505 C 612 318 662 385 662 450 C 662 515 612 582 505 582 H 318 V 566 H 350 V 334 H 318 Z
+     M 405 352 H 500 C 568 352 606 396 606 450 C 606 504 568 548 500 548 H 405 Z"/>
+  <path fill="#f3df4a" d="M 438 385 H 470 V 515 H 438 Z"/>
+  <path fill="#f3df4a" d="M 470 455 L 548 385 H 592 L 505 468 Z"/>
+  <path fill="#f3df4a" d="M 505 450 L 598 515 H 552 L 470 468 Z"/>
+  <text x="500" y="648" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="36" fill="#f3df4a" letter-spacing="3">ISO 9001-2015</text>
+  <!-- Ribbon -->
+  <path d="M 110 770 L 200 790 L 215 905 L 80 880 L 120 825 Z" fill="#f3df4a"/>
+  <path d="M 890 770 L 800 790 L 785 905 L 920 880 L 880 825 Z" fill="#f3df4a"/>
+  <path d="M 200 790 L 245 845 L 215 905 Z" fill="#222222"/>
+  <path d="M 800 790 L 755 845 L 785 905 Z" fill="#222222"/>
+  <path d="M 170 775 Q 500 850 830 775 L 830 885 Q 500 960 170 885 Z" fill="#f3df4a"/>
+  <text font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="29" fill="#222222" letter-spacing="0.5">
+    <textPath href="#arcRibbon" startOffset="50%" text-anchor="middle">INSTITUTE OF COMPUTER EDUCATION</textPath>
+  </text>
+</svg>
